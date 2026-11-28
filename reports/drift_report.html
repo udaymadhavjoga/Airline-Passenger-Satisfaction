@@ -20,7 +20,7 @@
             <div style="display: flex; justify-content: space-between; align-items: center;">
                 <div>
                     <h1 style="margin: 0 0 6px 0; font-size: 24px;">✈️ Production Data Drift Report</h1>
-                    <div style="color: #64748b; font-size: 13px;">Analyzed at: 2026-11-28T10:32:46.185291+00:00</div>
+                    <div style="color: #64748b; font-size: 13px;">Analyzed at: 2026-11-28T18:25:29.646242+00:00</div>
                 </div>
                 <div class="badge">DISTRIBUTION HEALTHY</div>
             </div>
@@ -30,15 +30,15 @@
                     <div class="stat-label">Reference Samples</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-num">50</div>
+                    <div class="stat-num">5</div>
                     <div class="stat-label">Production Logs</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-num">6 / 18</div>
+                    <div class="stat-num">2 / 18</div>
                     <div class="stat-label">Drifted Features</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-num">33.33%</div>
+                    <div class="stat-num">11.11%</div>
                     <div class="stat-label">Drift Share</div>
                 </div>
             </div>
@@ -48,13 +48,13 @@
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">Age</strong>
-                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
+                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0918</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1720</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.0299</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.6005</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">39.40 (±15.15)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">35.30 (±12.91)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">33.00 (±2.45)</b></div>
             </div>
         </div>
         
@@ -64,62 +64,62 @@
                 <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0073</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.2326</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.0409</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.5780</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">1190.50 (±998.04)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">1252.14 (±720.65)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">1000.00 (±0.00)</b></div>
             </div>
         </div>
         
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">Departure Delay</strong>
-                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
+                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0000</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.4848</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.2245</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4352</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">14.72 (±38.24)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">11.90 (±13.48)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">0.00 (±0.00)</b></div>
             </div>
         </div>
         
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">Arrival Delay</strong>
-                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
+                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0000</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.5622</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.2189</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4378</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">15.08 (±38.61)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">14.92 (±12.46)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">0.00 (±0.00)</b></div>
             </div>
         </div>
         
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">Departure and Arrival Time Convenience</strong>
-                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
+                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0301</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.2011</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.1714</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4620</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.06 (±1.53)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.46 (±1.27)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">2.40 (±1.20)</b></div>
             </div>
         </div>
         
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">Ease of Online Booking</strong>
-                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
+                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0046</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.2422</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.7929</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2657</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">2.76 (±1.40)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.50 (±1.06)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.40 (±1.50)</b></div>
             </div>
         </div>
         
@@ -129,10 +129,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.3911</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1242</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.9608</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2005</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.31 (±1.27)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.70 (±1.06)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.40 (±1.50)</b></div>
             </div>
         </div>
         
@@ -142,10 +142,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.3775</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1256</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.6503</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.3035</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.25 (±1.35)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.32 (±1.10)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.60 (±1.36)</b></div>
             </div>
         </div>
         
@@ -155,10 +155,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.1035</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1686</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.9616</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2000</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">2.98 (±1.28)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.46 (±1.17)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">2.80 (±1.60)</b></div>
             </div>
         </div>
         
@@ -168,10 +168,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.5025</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1136</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.7616</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2745</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.38 (±1.29)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.48 (±1.12)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.60 (±1.36)</b></div>
             </div>
         </div>
         
@@ -181,10 +181,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.2492</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1409</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.2184</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4380</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.44 (±1.32)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.32 (±1.26)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">4.00 (±0.00)</b></div>
             </div>
         </div>
         
@@ -194,10 +194,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.6139</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1040</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.1325</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4855</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.35 (±1.32)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.52 (±1.12)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">4.00 (±0.00)</b></div>
             </div>
         </div>
         
@@ -207,10 +207,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.3472</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1289</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.0884</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.5195</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.29 (±1.31)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.34 (±1.09)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">4.00 (±0.00)</b></div>
             </div>
         </div>
         
@@ -220,10 +220,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.3913</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1242</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.8452</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2498</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.20 (±1.33)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.36 (±1.21)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.20 (±0.98)</b></div>
             </div>
         </div>
         
@@ -233,23 +233,23 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.2763</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1373</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.9207</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.2216</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.64 (±1.18)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.68 (±1.24)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.20 (±1.47)</b></div>
             </div>
         </div>
         
         <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 12px; background: white;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <strong style="font-size: 16px; color: #1e293b;">In-flight Wifi Service</strong>
-                <span style="background: #ef4444; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">DRIFT</span>
+                <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0306</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.2007</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.1945</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4498</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">2.73 (±1.33)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.14 (±1.04)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.80 (±0.98)</b></div>
             </div>
         </div>
         
@@ -259,10 +259,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.0544</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1862</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.1510</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.4738</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.36 (±1.33)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.14 (±1.04)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">4.40 (±0.49)</b></div>
             </div>
         </div>
         
@@ -272,10 +272,10 @@
                 <span style="background: #10b981; color: white; padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 12px;">PASS</span>
             </div>
             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 13px; color: #64748b;">
-                <div>p-value: <b style="color: #0f172a;">0.2540</b></div>
-                <div>KS-statistic: <b style="color: #0f172a;">0.1403</b></div>
+                <div>p-value: <b style="color: #0f172a;">0.9876</b></div>
+                <div>KS-statistic: <b style="color: #0f172a;">0.1797</b></div>
                 <div>Ref Mean: <b style="color: #0f172a;">3.63 (±1.18)</b></div>
-                <div>Prod Mean: <b style="color: #0f172a;">3.46 (±1.04)</b></div>
+                <div>Prod Mean: <b style="color: #0f172a;">3.60 (±1.36)</b></div>
             </div>
         </div>
         

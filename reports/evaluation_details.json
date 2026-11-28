@@ -13,8 +13,8 @@
     "cv_train_accuracy": 0.9694,
     "cv_val_accuracy": 0.9518,
     "gap_pct": 1.75,
-    "training_time_seconds": 1.0152,
-    "prediction_time_ms": 5.0291,
+    "training_time_seconds": 0.9558,
+    "prediction_time_ms": 4.6531,
     "model_size_mb": 0.1464
   },
   "metrics": {

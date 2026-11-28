@@ -14,3 +14,7 @@ mlflow.db
 /data/ingested/
 /data/processed/
 /models/
+# Local dataset archive
+airline-satisfaction.tar
+# Local MLflow database
+mlflow_local.db
