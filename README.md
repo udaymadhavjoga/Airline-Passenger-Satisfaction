@@ -214,9 +214,7 @@ flowchart TD
 
 ## 🚀 Live Demo
 
-Try the deployed Airline Passenger Satisfaction Prediction app:
-
-[Open Live Application](https://airline-passenger-satisfaction-g8d6vaczd73lj8ag2djj2.streamlit.app/)
+[Open Airline Passenger Satisfaction Prediction](https://airline-passenger-satisfaction-g8d6vaczd73lj8ag2djij2.streamlit.app/)
 
 ## 👨‍💻 Author
 
