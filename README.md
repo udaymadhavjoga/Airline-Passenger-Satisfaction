@@ -182,6 +182,37 @@ flowchart TD
 </mermaid>
 ```
 
+
+## 📌 Project Development Sprints
+
+### Sprint 1 – Data Collection and Ingestion
+- Collected the Airline Passenger Satisfaction dataset.
+- Loaded and validated the dataset.
+- Checked missing values and data quality.
+- Prepared data for further processing.
+
+### Sprint 2 – Data Preprocessing and Feature Engineering
+- Handled missing values.
+- Performed categorical encoding.
+- Applied feature transformations.
+- Prepared training and testing datasets.
+
+### Sprint 3 – Model Building and Evaluation
+- Trained multiple machine learning models.
+- Used Optuna for hyperparameter optimization.
+- Applied cross-validation.
+- Compared model performance.
+- Selected the champion model.
+- Tracked experiments using MLflow.
+
+### Sprint 4 – Deployment and Monitoring
+- Developed an interactive Streamlit application.
+- Integrated the trained model for predictions.
+- Containerized the application using Docker.
+- Implemented prediction monitoring.
+- Added data drift detection.
+
+
 ## 👨‍💻 Author
 
 **Uday Madhav Joga**
