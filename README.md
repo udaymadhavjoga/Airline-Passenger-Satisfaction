@@ -155,6 +155,33 @@ Airline-Passenger-Satisfaction/
 └── README.md
 ```
 
+
+## 🏗️ Project Architecture
+
+```mermaid
+flowchart TD
+    A[Airline Dataset] --> B[Data Ingestion]
+    B --> C[Data Preprocessing]
+    C --> D[Feature Engineering]
+    D --> E[Model Building]
+    E --> F[Hyperparameter Optimization - Optuna]
+    F --> G[Model Evaluation]
+    G --> H[Champion Model Selection]
+    H --> I[Save Model - model.pkl]
+
+    E --> J[MLflow Experiment Tracking]
+    G --> J
+
+    I --> K[Streamlit Application]
+    K --> L[Passenger Satisfaction Prediction]
+
+    L --> M[Prediction Monitoring]
+    M --> N[Data Drift Detection]
+
+    K --> O[Docker Container]
+</mermaid>
+```
+
 ## 👨‍💻 Author
 
 **Uday Madhav Joga**
